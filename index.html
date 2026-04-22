@@ -8,6 +8,12 @@
       content="ORCA organizes community river cleanups, documents field operations, and restores Oregon waterways with transparent impact reporting."
     >
     <title>ORCA | Oregon River Cleanup Association</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    >
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -15,33 +21,42 @@
 
     <header class="site-header" data-header>
       <a class="brand" href="#hero" aria-label="ORCA home">
-        <img class="brand-logo" src="images/image-42-original.png" alt="ORCA">
-        <span>Oregon River Cleanup Association</span>
+        <img class="brand-logo" src="images/image-96.png" alt="ORCA">
+        <span>O.R.C.A.</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span>Menu</span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a href="#hero">Hero</a>
+        <a href="#hero">Home</a>
         <a href="#mission">Mission</a>
         <a href="#impact">Impact</a>
-        <a href="#operations">Operations</a>
-        <a href="#work">How It Works</a>
         <a href="#involved">Get Involved</a>
         <a href="#donate">Donate</a>
-        <a href="#transparency">Transparency</a>
-        <a href="#together">Together</a>
-        <a href="#founders">Founders</a>
-        <a href="#contact">Contact</a>
+        <details class="nav-group">
+          <summary>About</summary>
+          <div class="nav-dropdown">
+            <a href="#transparency">Transparency</a>
+            <a href="#founders">Founders</a>
+            <a href="#together">Together</a>
+          </div>
+        </details>
+        <details class="nav-group">
+          <summary>Our Work</summary>
+          <div class="nav-dropdown">
+            <a href="#operations">Operations</a>
+            <a href="#work">How It Works</a>
+          </div>
+        </details>
       </nav>
     </header>
 
     <main>
-      <div class="section-pair hero-pair" style="--pair-bg: url('images/image-1.jpg')">
-        <section class="section hero image-section" id="hero">
+      <div class="section-pair hero-pair">
+        <section class="section hero image-section bg-hero" id="hero">
           <div class="section-inner hero-inner">
             <p class="eyebrow">Oregon River Cleanup Association</p>
-            <h1>Cleaner rivers begin with organized hands on the water.</h1>
+            <h1 class="section-headline">Healing rivers<br>through direct action.</h1>
             <p class="lead">
               ORCA mobilizes volunteers, documents field conditions, and removes river debris to protect sensitive habitat and coastal waters.
             </p>
@@ -56,55 +71,47 @@
           </div>
         </section>
 
-        <section class="section split-section" id="mission">
-          <div class="section-inner split-grid">
-            <div>
-              <p class="eyebrow">Mission</p>
-              <h2>Protect Oregon rivers through cleanup, stewardship, and public accountability.</h2>
+        <section class="section split-section bg-mission" id="mission">
+          <div class="section-inner split-grid mission-grid">
+            <div class="mission-intro">
+              <p class="eyebrow">MISSION</p>
+              <h2 class="section-headline">Protect Oregon rivers<br>through cleanup, stewardship,<br>and public accountability.</h2>
             </div>
-            <div class="copy-stack">
+            <div class="copy-stack mission-copy">
               <p>
-                ORCA brings neighbors, paddlers, students, and local partners together for focused cleanup projects across Oregon watersheds.
+                ORCA brings volunteers, partners, and local communities together for focused cleanup operations across Oregon’s waterways.
               </p>
               <p>
-                Every operation is designed to leave a cleaner river, better field notes, and clearer next steps for long-term stewardship.
+                Each operation removes debris, documents conditions, and creates a clear record for long-term stewardship.
               </p>
             </div>
           </div>
         </section>
       </div>
 
-      <div class="section-pair" style="--pair-bg: url('images/image-2.jpg')">
-        <section class="section image-section impact-section" id="impact">
+      <div class="section-pair">
+        <section class="section image-section impact-section bg-impact" id="impact">
           <div class="section-inner">
             <p class="eyebrow">Measured Impact</p>
-            <h2>Field work that can be counted, checked, and improved.</h2>
+            <h2 class="section-headline">Measured impact.<br>Real results.</h2>
             <div class="stats-grid" aria-label="ORCA measured impact">
               <article class="stat-card">
-                <strong><span data-counter data-target="18400">0</span>+</strong>
+                <strong><span data-counter data-target="18400">0</span><span class="stat-plus">+</span></strong>
                 <span>Pounds of debris removed</span>
               </article>
               <article class="stat-card">
-                <strong><span data-counter data-target="72">0</span></strong>
-                <span>Cleanup operations coordinated</span>
-              </article>
-              <article class="stat-card">
-                <strong><span data-counter data-target="410">0</span>+</strong>
+                <strong><span data-counter data-target="410">0</span><span class="stat-plus">+</span></strong>
                 <span>Volunteer shifts completed</span>
-              </article>
-              <article class="stat-card">
-                <strong><span data-counter data-target="31">0</span></strong>
-                <span>River miles documented</span>
               </article>
             </div>
           </div>
         </section>
 
-        <section class="section" id="operations">
+        <section class="section bg-operations" id="operations">
           <div class="section-inner">
             <div class="section-heading">
               <p class="eyebrow">Documented Field Operations</p>
-              <h2>Cleanups are planned like fieldwork, not one-day photo ops.</h2>
+              <h2 class="section-headline">Field operations, not photo ops.</h2>
             </div>
             <div class="feature-grid">
               <article>
@@ -124,11 +131,11 @@
         </section>
       </div>
 
-      <div class="section-pair" style="--pair-bg: url('images/image-3.jpg')">
-        <section class="section image-section" id="work">
+      <div class="section-pair">
+        <section class="section image-section bg-work" id="work">
           <div class="section-inner">
             <p class="eyebrow">How ORCA Works</p>
-            <h2>Three practical steps keep each project focused.</h2>
+            <h2 class="section-headline">How each project gets done.</h2>
             <div class="steps">
               <article>
                 <span>01</span>
@@ -149,109 +156,148 @@
           </div>
         </section>
 
-        <section class="section split-section" id="involved">
+        <section class="section split-section bg-involved" id="involved">
           <div class="section-inner split-grid">
             <div>
               <p class="eyebrow">Get Involved</p>
-              <h2>Bring your time, your boat, your field skills, or your steady hands.</h2>
+              <h2 class="section-headline">Bring your time, your skills, or your hands.</h2>
             </div>
-            <div class="copy-stack">
+            <div class="copy-stack involved-copy">
               <p>
-                Volunteers help with shoreline sweeps, raft-supported hauling, site photography, check-in tables, data entry, and community outreach.
+                Volunteers support cleanup operations, shoreline work, debris removal, documentation, and community outreach.
               </p>
-              <a class="button button-dark" href="https://forms.google.com/" target="_blank" rel="noopener">Get Involved</a>
+              <p>No experience required. Just show up ready to help.</p>
+              <a class="button button-primary" href="https://forms.google.com/" target="_blank" rel="noopener">Join a Cleanup</a>
             </div>
           </div>
         </section>
       </div>
 
-      <div class="section-pair" style="--pair-bg: url('images/image-4.jpg')">
-        <section class="section image-section donate-section" id="donate">
+      <div class="section-pair">
+        <section class="section image-section donate-section bg-donate" id="donate">
           <div class="section-inner narrow">
             <p class="eyebrow">Donate</p>
-            <h2>Fund the practical work: gloves, haul bags, disposal fees, safety gear, and field documentation.</h2>
+            <h2 class="section-headline">Fund the work that restores rivers.</h2>
             <p>
-              Your donation helps ORCA move from concern to measurable river recovery, one cleanup at a time.
+              Your donation supports equipment, disposal, safety, and the fieldwork that makes cleanup possible.
             </p>
-            <a class="button button-primary" href="https://www.zeffy.com/" target="_blank" rel="noopener">Donate</a>
+            <a class="button button-primary" href="https://www.zeffy.com/" target="_blank" rel="noopener">Fund a Cleanup</a>
+            <p class="donate-trust">Tax-deductible. Direct impact.</p>
           </div>
         </section>
 
-        <section class="section" id="transparency">
+        <section class="section bg-transparency" id="transparency">
           <div class="section-inner">
             <div class="section-heading">
               <p class="eyebrow">Transparency & Accountability</p>
-              <h2>Trust is built through clear records.</h2>
+              <h2 class="section-headline">Clear records. Real accountability.</h2>
             </div>
             <div class="accountability-grid">
               <article>
-                <h3>Open Metrics</h3>
-                <p>Impact numbers are tied to field logs, weights, and operation summaries.</p>
+                <h3>Open Data</h3>
+                <p>Impact numbers are tied directly to field logs, weights, and operation summaries.</p>
               </article>
               <article>
-                <h3>Responsible Spending</h3>
-                <p>Donations are directed toward cleanup supplies, logistics, disposal, and safety.</p>
+                <h3>Where Funds Go</h3>
+                <p>Donations support cleanup supplies, logistics, disposal, and safety.</p>
               </article>
               <article>
-                <h3>Community Review</h3>
-                <p>Partners and volunteers can help improve methods, reporting, and future priorities.</p>
+                <h3>Continuous Review</h3>
+                <p>Partners and volunteers help improve methods, reporting, and future operations.</p>
               </article>
               <article>
-                <h3>Safety First</h3>
-                <p>Site leads evaluate conditions and keep operations within clear volunteer roles.</p>
+                <h3>Field Safety</h3>
+                <p>Site leads assess conditions and keep operations structured and safe.</p>
               </article>
             </div>
           </div>
         </section>
       </div>
 
-      <div class="section-pair" style="--pair-bg: url('images/image-5.jpg')">
-        <section class="section image-section together-section" id="together">
+      <div class="section-pair">
+        <section class="section image-section together-section bg-together" id="together">
           <div class="section-inner narrow">
             <p class="eyebrow">Restoring Oregon Rivers &ndash; Together</p>
-            <h2>Cleaner rivers are a shared responsibility.</h2>
+            <h2 class="section-headline">Cleaner rivers don’t happen by accident.</h2>
             <p>
-              ORCA connects local care with organized action so every cleanup strengthens the next one.
+              ORCA turns local effort into real cleanup work&mdash;one project at a time.
             </p>
-            <div class="button-row">
-              <a class="button button-primary" href="https://www.zeffy.com/" target="_blank" rel="noopener">Donate</a>
-              <a class="button button-secondary" href="https://forms.google.com/" target="_blank" rel="noopener">Get Involved</a>
+            <div class="button-row closing-actions">
+              <a class="button button-primary" href="https://www.zeffy.com/" target="_blank" rel="noopener">Fund a Cleanup</a>
+              <a class="button button-secondary" href="https://forms.google.com/" target="_blank" rel="noopener">Join a Cleanup</a>
             </div>
           </div>
         </section>
 
-        <section class="section" id="founders">
+        <section class="section bg-founders" id="founders">
           <div class="section-inner">
             <div class="section-heading">
               <p class="eyebrow">Founders</p>
-              <h2>Founded by river stewards who believe cleanup work should be practical, documented, and welcoming.</h2>
+              <h2 class="section-headline">Built by people with real-world experience.</h2>
+              <p class="founder-intro">
+                ORCA turns that experience into organized, repeatable cleanup that makes each effort stronger than the last.
+              </p>
             </div>
             <div class="founder-grid">
-              <article>
-                <h3>Field Leadership</h3>
-                <p>ORCA founders bring hands-on cleanup coordination, volunteer care, and a respect for Oregon waterways.</p>
+              <article class="founder-card">
+                <figure class="founder-media">
+                  <img
+                    class="founder-image founder-image-wyatt"
+                    src="images/image-32.png"
+                    alt="Wyatt Allen cutting steel debris beside a riverbank"
+                  >
+                </figure>
+                <div class="founder-copy">
+                  <p class="founder-role">Co-Founder</p>
+                  <h3>Wyatt Allen</h3>
+                  <p>
+                    Wyatt Allen grew up on the rivers of the Pacific Northwest, spending his early years fishing, boating, and working along the water. He developed a strong work ethic at a young age through hands-on labor in a sawmill and later in commercial fishing. That background shaped his approach to ORCA&mdash;focused on direct action, practical solutions, and doing the work where it matters most.
+                  </p>
+                </div>
               </article>
-              <article>
-                <h3>Community Partnerships</h3>
-                <p>The work grows through relationships with neighbors, local businesses, schools, and conservation partners.</p>
+              <article class="founder-card">
+                <figure class="founder-media">
+                  <img
+                    class="founder-image founder-image-oliver"
+                    src="images/image-31.png"
+                    alt="Oliver Fothergill aboard a vessel with open ocean and sky behind him"
+                  >
+                </figure>
+                <div class="founder-copy">
+                  <p class="founder-role">Co-Founder</p>
+                  <h3>Oliver Fothergill</h3>
+                  <p>
+                    Oliver Fothergill is a longtime commercial fishing captain with decades of experience operating in demanding marine environments. His career has centered on vessel operations, leadership at sea, and managing crews and equipment in high-pressure conditions. Through ORCA, he brings that operational discipline and real-world problem-solving to river cleanup and recovery efforts.
+                  </p>
+                </div>
               </article>
             </div>
           </div>
         </section>
       </div>
 
-      <div class="section-pair" style="--pair-bg: url('images/image-6.jpg')">
+      <div class="section-pair">
         <section class="section contact-section" id="contact">
           <div class="section-inner contact-grid">
-            <div>
+            <div class="contact-copy">
               <p class="eyebrow">Contact</p>
-              <h2>Ready to organize a cleanup or partner with ORCA?</h2>
-              <p>Send a note with your river, access point, concern, or volunteer interest.</p>
+              <h2 class="section-headline">Ready to organize a cleanup or partner with ORCA?</h2>
+              <p>Send a note with your river, access point, concern, partnership idea, or volunteer interest.</p>
             </div>
             <div class="contact-card">
-              <a href="mailto:hello@oregonrivercleanup.org">hello@oregonrivercleanup.org</a>
-              <a href="https://forms.google.com/" target="_blank" rel="noopener">Volunteer interest form</a>
-              <a href="https://www.zeffy.com/" target="_blank" rel="noopener">Donation page</a>
+              <div class="contact-card-block">
+                <p class="contact-card-label">Email</p>
+                <a class="contact-email" href="mailto:info@supportorca.org">info@supportorca.org</a>
+              </div>
+              <div class="contact-actions" aria-label="Contact actions">
+                <a href="https://forms.google.com/" target="_blank" rel="noopener">Report River Debris</a>
+                <a href="https://forms.google.com/" target="_blank" rel="noopener">Volunteer Interest Form</a>
+                <a href="https://www.zeffy.com/" target="_blank" rel="noopener">Donation Page</a>
+              </div>
+              <div class="contact-org">
+                <p>Oregon River Cleanup Association (ORCA)</p>
+                <p>A nonprofit focused on removing debris and material from rivers and waterways in Oregon and Washington.</p>
+              </div>
             </div>
           </div>
         </section>

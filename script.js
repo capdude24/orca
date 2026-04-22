@@ -1,7 +1,6 @@
 const header = document.querySelector("[data-header]");
 const navToggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector("#site-nav");
-const sectionPairs = document.querySelectorAll(".section-pair");
 const counters = document.querySelectorAll("[data-counter]");
 
 const setHeaderState = () => {
@@ -27,33 +26,6 @@ if (navToggle) {
     }
   });
 }
-
-const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
-let parallaxFrame = null;
-
-const updateParallax = () => {
-  parallaxFrame = null;
-  const viewportHeight = window.innerHeight || 1;
-  const viewportCenter = viewportHeight / 2;
-
-  sectionPairs.forEach((pair) => {
-    const rect = pair.getBoundingClientRect();
-    if (rect.bottom < 0 || rect.top > viewportHeight) return;
-
-    const pairCenter = rect.top + rect.height / 2;
-    const offset = clamp((pairCenter - viewportCenter) * -0.26, -170, 170);
-    pair.style.setProperty("--parallax-y", `${offset}px`);
-  });
-};
-
-const requestParallaxUpdate = () => {
-  if (parallaxFrame !== null) return;
-  parallaxFrame = requestAnimationFrame(updateParallax);
-};
-
-updateParallax();
-window.addEventListener("scroll", requestParallaxUpdate, { passive: true });
-window.addEventListener("resize", requestParallaxUpdate);
 
 const animateCounter = (element) => {
   const target = Number(element.dataset.target);
